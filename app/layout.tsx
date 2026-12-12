@@ -1,14 +1,8 @@
 import type { Metadata } from "next";
 import { inter } from "@/utils/fonts";
-import Providers from "@/components/DarkLightMode/providers";
 import "@/styles/globals.css";
 import Header from "@/components/_blocks/header/header";
 import Footer from "@/components/_blocks/footer/footer";
-
-// @next-codemod-ignore Cache Components adoption: this segment temporarily allows blocking.
-// Remove this opt-out after verifying the segment passes validation without it.
-// See: https://nextjs.org/docs/app/guides/migrating-to-cache-components
-export const instant = false;
 
 export const metadata: Metadata = {
   title: "Create Next App",
